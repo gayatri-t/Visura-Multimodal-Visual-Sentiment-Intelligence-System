@@ -1,0 +1,10 @@
+{
+  "state": "IDLE",
+  "last_run": {
+    "category": "Summer Dresses",
+    "products_collected": 150,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-14T20:58:55.206385Z"
+  },
+  "low_confidence_categories": []
+}

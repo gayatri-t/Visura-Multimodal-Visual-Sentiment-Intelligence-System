@@ -1,0 +1,43 @@
+# Core
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# Agent
+langchain
+langgraph
+langchain-groq          # replaces langchain-openai (free via console.groq.com)
+
+# Data — HuggingFace Amazon Reviews 2023 (free, no API key needed)
+datasets
+huggingface-hub
+
+# Embeddings & Vision
+sentence-transformers
+open-clip-torch
+Pillow
+torch
+torchvision
+
+# ML
+scikit-learn
+xgboost
+numpy
+pandas
+
+# Data & Storage
+sqlalchemy
+asyncpg
+redis
+httpx
+# boto3 not needed until S3 deployment
+
+# Monitoring & Logging
+evidently
+mlflow
+structlog
+
+# Testing
+pytest
+pytest-asyncio

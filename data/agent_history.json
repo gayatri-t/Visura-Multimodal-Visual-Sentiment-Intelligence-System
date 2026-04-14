@@ -1,0 +1,37 @@
+[ {
+    "category": "Formal Dresses",
+    "products_collected": 150,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-06T20:58:55.206385Z"
+  },
+  {
+    "category": "Earthy Decor",
+    "products_collected": 150,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-08T15:12:21.52315Z"
+  },
+  {
+    "category": "Wireless Mouse",
+    "products_collected": 147,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-14T20:24:59.694251Z"
+  },
+  {
+    "category": "Wireless Mouse",
+    "products_collected": 150,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-14T20:27:23.153541Z"
+  },
+  {
+    "category": "Move out Boxes",
+    "products_collected": 150,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-14T20:33:53.080961Z"
+  },
+  {
+    "category": "Summer Dresses",
+    "products_collected": 150,
+    "triggered_by": "manual",
+    "completed_at": "2026-04-14T20:58:55.206385Z"
+  }
+]
