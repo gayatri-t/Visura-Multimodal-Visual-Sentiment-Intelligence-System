@@ -1,6 +1,7 @@
 # Ignore local environment files
 .env
-configs/*.env
+.env.local
+.env.*.local
 
 # Node / frontend dependencies
 node_modules/
